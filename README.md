@@ -1,4 +1,4 @@
 # Kali-
-this is my 1st repo
+This is my First Github Repos
 <br>
-author- vikas 
+Author - VIKAS 
